@@ -1,0 +1,38 @@
+# ============================================================================
+# PROYECTO: CLASIFICACIÓN DE SUPERVIVENCIA EN EL TITANIC
+# ============================================================================
+# Archivo de dependencias para Python 3.8+
+#
+# Para instalar todas las dependencias, ejecutar:
+#     pip install -r requirements.txt
+#
+# Para crear un entorno virtual:
+#     python -m venv venv
+#     source venv/bin/activate  (Linux/Mac)
+#     venv\Scripts\activate     (Windows)
+# ============================================================================
+
+# Manipulación de datos
+pandas>=1.3.0
+numpy>=1.21.0
+
+# Machine Learning
+scikit-learn>=1.0.0
+
+# Visualización
+matplotlib>=3.4.0
+seaborn>=0.11.0
+
+# Jupyter (opcional, para usar el notebook)
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# Utilidades
+scipy>=1.7.0
+
+# ============================================================================
+# NOTAS:
+# - Versiones mínimas especificadas para compatibilidad
+# - Todas las librerías son compatibles con Python 3.8+
+# - Para actualizar todas las librerías: pip install --upgrade -r requirements.txt
+# ============================================================================
